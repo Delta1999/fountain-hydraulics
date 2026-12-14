@@ -2,6 +2,10 @@
 
 ![Fuente](docs/img/render_hero.png)
 
+| Vista | Sección (canales y depósito interiores) |
+|---|---|
+| ![Vista tres cuartos](docs/img/render_three_quarter.png) | ![Sección](docs/img/render_section_3q.png) |
+
 *English summary: a Python script that measures the real geometry of a 3D-printed tabletop fountain from its final STL and solves the pump–reservoir operating point (linear pump curve, orifice flow bounded by three models, Darcy–Weisbach losses, weir overflow, jet breakup, start/stop volumes). It flags drip irregularity, water touching the ceiling and an under-submerged pump before anything is printed.*
 
 ## Contexto
