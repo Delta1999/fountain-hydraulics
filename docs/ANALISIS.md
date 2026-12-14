@@ -12,7 +12,7 @@ Una fuente de sobremesa impresa en 3D tiene geometría fija: si la lluvia gotea 
 - Con los modelos superior y central, la lluvia funciona (chorro continuo hasta la rejilla, Weber 7,5, caída 74 mm), salvo el caso de bomba débil con Torricelli: columna 17,7 mm < 1,3× la retención capilar (14,7 mm) → goteo irregular.
 - El modelo de goteo inferior deja la lluvia en ~8 L/h y casi todo el caudal pasa por el rebosadero (hasta 71 L/h); ahí aparece «bomba poco sumergida».
 - El rebosadero admite 89 L/h en lámina libre y 110 L/h ahogado: cubre el peor excedente (71 L/h).
-- Se debe rellenar con la bomba parada; en marcha, al parar el nivel sube 2,0 mm (el labio está a 1,5 mm de margen sobre la marca de relleno).
+- Se debe rellenar con la bomba parada; en marcha, al parar el nivel sube 2,0 mm desde la marca (z 38,0), es decir, hasta z 40,0, por encima del labio del marco (z 39,5).
 
 ## Verificación
 - Se reprodujo el análisis completo con un entorno limpio (Python 3.14, dependencias de `requirements.txt`) sobre el STL de la versión v2 y el JSON resultante **coincide con el guardado** (comparación numérica con tolerancia 1e-6).
